@@ -1,38 +1,39 @@
 # 🧠 AI-Powered Todo List
 
-Una aplicación de gestión de tareas inteligente que utiliza Inteligencia Artificial para combatir la parálisis por análisis. Este proyecto no solo permite listar tareas, sino que **descompone automáticamente objetivos complejos en pasos accionables y manejables**.
+An intelligent task management application that uses Artificial Intelligence to combat analysis paralysis. This project not only allows listing tasks, but **automatically breaks down complex goals into actionable and manageable steps**.
 
 ![Project Status](https://img.shields.io/badge/Status-Active-success)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
-## ✨ Características Principales
+## ✨ Key Features
 
-* **Desglose de Tareas con IA:** Ingresa una meta compleja (ej: "Aprender Rust") y el agente de IA generará un plan de acción paso a paso.
-* **Gestión de Estado en Tiempo Real:** Actualizaciones instantáneas de tareas completadas y pendientes.
-* **Interfaz Minimalista y Veloz:** Gracias a la arquitectura de Islas de Astro.
-* **Backend Edge-Ready:** API ultraligera construida con Hono.
+* **AI Task Breakdown:** Enter a complex goal (e.g., "Learn Rust") and the AI agent will generate a step-by-step action plan.
+* **Real-Time State Management:** Instant updates of completed and pending tasks.
+* **Minimalist and Fast Interface:** Thanks to Astro's Islands architecture.
+* **Edge-Ready Backend:** Ultra-lightweight API built with Hono.
 
 ## 🛠️ Tech Stack
 
-El proyecto utiliza una arquitectura moderna enfocada en el rendimiento y la escalabilidad serverless:
+The project uses a modern architecture focused on performance and serverless scalability:
 
-* **Frontend:** [Astro](https://astro.build/) (Renderizado híbrido y componentes interactivos).
-* **Backend / API:** [Hono](https://hono.dev/) (Framework web ligero para el Edge).
+* **Runtime:** [Bun](https://bun.sh/) (Fast JavaScript runtime and package manager).
+* **Frontend:** [React](https://reactjs.org/) with [Astro](https://astro.build/) (Hybrid rendering and interactive components).
+* **Backend / API:** [Hono](https://hono.dev/) (Lightweight web framework for the Edge).
 * **Base de Datos:** [Supabase](https://supabase.com/) (PostgreSQL + Auth).
-* **Infraestructura & Hosting:** [Netlify](https://www.netlify.com/) (Hosting de estáticos y Serverless Functions).
-* **IA:** Gemini API
+* **Infrastructure & Hosting:** [Railway](https://railway.app/) (Modern app deployment platform).
+* **AI:** Gemini API
 
-## 🚀 Instalación y Configuración Local
+## 🚀 Local Installation and Setup
 
-Sigue estos pasos para levantar el proyecto en tu entorno local.
+Follow these steps to set up the project in your local environment.
 
-### Prerrequisitos
+### Prerequisites
 
-* Node.js (v24)
-* Cuenta en Supabase y Netlify
+* Bun (latest version)
+* Railway account
 
-### 1. Clonar el repositorio
+### 1. Clone the repository
 
 ```bash
-git clone [https://github.com/tu-usuario/ai-todo-list.git](https://github.com/tu-usuario/ai-todo-list.git)
-cd ai-todo-list
+git clone git@github.com:Antares101/Another-TO-DO-List.git
+cd Another-TO-DO-List
